@@ -1,0 +1,37 @@
+/* Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* Generics */
+body {
+	font-family: sans-serif;
+	height: 250vh;
+}
+
+/* Utils */
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+header {
+	height: 70px;
+	background-color: steelblue;
+	text-align: center;
+	line-height: 70px;
+	font-size: 24px;
+	font-weight: 500;
+	color: #fff;
+
+	position: sticky;
+	top: 0;
+}
+
+section {
+	border: 1px dashed red;
+	margin-bottom: 2rem;
+}

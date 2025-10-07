@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 80%;
+  max-width: 900px;
+  margin: 0 auto;
+
+  /* debug */
+  border: 1px solid black;
+  height: 500px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  color: white;
+  border: 1px solid black;
+}
+
+.square.blue {
+  background-color: blue;
+  width: 200px;
+  height: 200px;
+}
+
+.square.red {
+  background-color: red;
+  width: 80px;
+  height: 80px;
+}
+
+.square.green {
+  background-color: green;
+}
+
+.box {
+  display: flex;
+  gap: 10px;
+  width: 700px;
+  height: 500px;
+  background-color: lightcoral;
+  border: 1px solid black;
+  margin: 20px;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  margin: 20px;
+  padding: 10px;
+}
+
+button:hover {
+  background-color: green;
+}
+
+button:hover span {
+  font-size: 2rem;
+}
